@@ -1,0 +1,231 @@
+{
+  "batches": [
+    {
+      "batchId": "csg-mx2iuu4s-69au",
+      "at": "2026-11-30T00:20:31.372Z",
+      "count": 55,
+      "changes": [
+        {
+          "path": "/",
+          "newRecordId": "SCHEMA-BONNYRIGG-0001"
+        },
+        {
+          "path": "/about",
+          "newRecordId": "SCHEMA-BONNYRIGG-0002"
+        },
+        {
+          "path": "/showroom",
+          "newRecordId": "SCHEMA-BONNYRIGG-0003"
+        },
+        {
+          "path": "/faqs",
+          "newRecordId": "SCHEMA-BONNYRIGG-0004"
+        },
+        {
+          "path": "/gallery",
+          "newRecordId": "SCHEMA-BONNYRIGG-0005"
+        },
+        {
+          "path": "/guides",
+          "newRecordId": "SCHEMA-BONNYRIGG-0006"
+        },
+        {
+          "path": "/guides/how-many-tiles-do-i-need",
+          "newRecordId": "SCHEMA-BONNYRIGG-0007"
+        },
+        {
+          "path": "/guides/rectified-tiles",
+          "newRecordId": "SCHEMA-BONNYRIGG-0008"
+        },
+        {
+          "path": "/guides/tile-adhesive-and-grout",
+          "newRecordId": "SCHEMA-BONNYRIGG-0009"
+        },
+        {
+          "path": "/guides/tile-finishes",
+          "newRecordId": "SCHEMA-BONNYRIGG-0010"
+        },
+        {
+          "path": "/guides/tile-sizes-and-layouts",
+          "newRecordId": "SCHEMA-BONNYRIGG-0011"
+        },
+        {
+          "path": "/guides/tile-slip-ratings",
+          "newRecordId": "SCHEMA-BONNYRIGG-0012"
+        },
+        {
+          "path": "/privacy-policy",
+          "newRecordId": "SCHEMA-BONNYRIGG-0013"
+        },
+        {
+          "path": "/sales-terms-conditions",
+          "newRecordId": "SCHEMA-BONNYRIGG-0014"
+        },
+        {
+          "path": "/vehicle-loading-policy",
+          "newRecordId": "SCHEMA-BONNYRIGG-0015"
+        },
+        {
+          "path": "/collections/angles-trims",
+          "newRecordId": "SCHEMA-BONNYRIGG-3192"
+        },
+        {
+          "path": "/collections/basin-mixer",
+          "newRecordId": "SCHEMA-BONNYRIGG-3193"
+        },
+        {
+          "path": "/collections/basins",
+          "newRecordId": "SCHEMA-BONNYRIGG-3194"
+        },
+        {
+          "path": "/collections/bathroom-accessories",
+          "newRecordId": "SCHEMA-BONNYRIGG-3195"
+        },
+        {
+          "path": "/collections/bathroom-tiles",
+          "newRecordId": "SCHEMA-BONNYRIGG-3196"
+        },
+        {
+          "path": "/collections/bath-spouts",
+          "newRecordId": "SCHEMA-BONNYRIGG-3197"
+        },
+        {
+          "path": "/collections/bath-tub",
+          "newRecordId": "SCHEMA-BONNYRIGG-3198"
+        },
+        {
+          "path": "/collections/cement-mixers",
+          "newRecordId": "SCHEMA-BONNYRIGG-3199"
+        },
+        {
+          "path": "/collections/combo-mixer",
+          "newRecordId": "SCHEMA-BONNYRIGG-3200"
+        },
+        {
+          "path": "/collections/floor-waste-grates",
+          "newRecordId": "SCHEMA-BONNYRIGG-3201"
+        },
+        {
+          "path": "/collections/grout-primer-additives",
+          "newRecordId": "SCHEMA-BONNYRIGG-3202"
+        },
+        {
+          "path": "/collections/mirror",
+          "newRecordId": "SCHEMA-BONNYRIGG-3203"
+        },
+        {
+          "path": "/collections/outdoor-tiles",
+          "newRecordId": "SCHEMA-BONNYRIGG-3204"
+        },
+        {
+          "path": "/collections/sand-cement",
+          "newRecordId": "SCHEMA-BONNYRIGG-3205"
+        },
+        {
+          "path": "/collections/sealers-cleaners",
+          "newRecordId": "SCHEMA-BONNYRIGG-3206"
+        },
+        {
+          "path": "/collections/showers",
+          "newRecordId": "SCHEMA-BONNYRIGG-3207"
+        },
+        {
+          "path": "/collections/silicone",
+          "newRecordId": "SCHEMA-BONNYRIGG-3208"
+        },
+        {
+          "path": "/collections/tap-sets",
+          "newRecordId": "SCHEMA-BONNYRIGG-3209"
+        },
+        {
+          "path": "/collections/tiling-tools",
+          "newRecordId": "SCHEMA-BONNYRIGG-3210"
+        },
+        {
+          "path": "/collections/toilet",
+          "newRecordId": "SCHEMA-BONNYRIGG-3211"
+        },
+        {
+          "path": "/collections/wall-mixer",
+          "newRecordId": "SCHEMA-BONNYRIGG-3212"
+        },
+        {
+          "path": "/collections/wall-tiles",
+          "newRecordId": "SCHEMA-BONNYRIGG-3213"
+        },
+        {
+          "path": "/collections/waterproofing",
+          "newRecordId": "SCHEMA-BONNYRIGG-3214"
+        },
+        {
+          "path": "/collections/clearance",
+          "newRecordId": "SCHEMA-BONNYRIGG-3215"
+        },
+        {
+          "path": "/collections/shower-screen",
+          "newRecordId": "SCHEMA-BONNYRIGG-3243"
+        },
+        {
+          "path": "/collections/adhesives",
+          "newRecordId": "SCHEMA-BONNYRIGG-3244"
+        },
+        {
+          "path": "/collections/bt-specials",
+          "newRecordId": "SCHEMA-BONNYRIGG-3245"
+        },
+        {
+          "path": "/collections/floor-tiles",
+          "newRecordId": "SCHEMA-BONNYRIGG-3246"
+        },
+        {
+          "path": "/collections/kitchen-mixer",
+          "newRecordId": "SCHEMA-BONNYRIGG-3247"
+        },
+        {
+          "path": "/collections/kitchen-sinks",
+          "newRecordId": "SCHEMA-BONNYRIGG-3248"
+        },
+        {
+          "path": "/collections/marble-look-tiles",
+          "newRecordId": "SCHEMA-BONNYRIGG-3249"
+        },
+        {
+          "path": "/collections/stone-look-tiles",
+          "newRecordId": "SCHEMA-BONNYRIGG-3250"
+        },
+        {
+          "path": "/collections/tiles",
+          "newRecordId": "SCHEMA-BONNYRIGG-3251"
+        },
+        {
+          "path": "/collections/trade-supplies",
+          "newRecordId": "SCHEMA-BONNYRIGG-3252"
+        },
+        {
+          "path": "/collections/vanity",
+          "newRecordId": "SCHEMA-BONNYRIGG-3253"
+        },
+        {
+          "path": "/tile-visualiser",
+          "newRecordId": "SCHEMA-BONNYRIGG-3322"
+        },
+        {
+          "path": "/shop",
+          "newRecordId": "SCHEMA-BONNYRIGG-3323"
+        },
+        {
+          "path": "/collections/bathroom-ware",
+          "newRecordId": "SCHEMA-BONNYRIGG-3326"
+        },
+        {
+          "path": "/collections/kitchen",
+          "newRecordId": "SCHEMA-BONNYRIGG-3327"
+        },
+        {
+          "path": "/collections/tapware",
+          "newRecordId": "SCHEMA-BONNYRIGG-3328"
+        }
+      ]
+    }
+  ]
+}
