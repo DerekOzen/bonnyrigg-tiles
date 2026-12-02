@@ -1,6 +1,6 @@
 [
   {
-    "id": "js-mx5o05pc-vz0gg",
+    "id": "js-mx5o1ufy-1otni",
     "name": "Car Park Sale: 10% off BT Specials (auto-ends 13 Dec)",
     "enabled": true,
     "type": "inline",
@@ -9,7 +9,7 @@
     "scope": "all",
     "pages": [],
     "autoInject": true,
-    "updatedAt": "2026-12-02T05:08:59.896Z"
+    "updatedAt": "2026-12-02T05:10:20.637Z"
   },
   {
     "id": "js-mx0iifp4-5cvtg",
@@ -21,7 +21,7 @@
     "scope": "all",
     "pages": [],
     "autoInject": true,
-    "updatedAt": "2026-12-02T05:08:59.896Z"
+    "updatedAt": "2026-12-02T05:10:20.637Z"
   },
   {
     "id": "js-mwyd1aea-op9eb",
@@ -33,7 +33,7 @@
     "scope": "all",
     "pages": [],
     "autoInject": true,
-    "updatedAt": "2026-12-02T05:08:59.896Z"
+    "updatedAt": "2026-12-02T05:10:20.637Z"
   },
   {
     "id": "js-mwt9xdil-q9yn8",
@@ -45,7 +45,7 @@
     "scope": "all",
     "pages": [],
     "autoInject": true,
-    "updatedAt": "2026-12-02T05:08:59.896Z"
+    "updatedAt": "2026-12-02T05:10:20.637Z"
   },
   {
     "id": "js-mwerasf3-hqnrv",
@@ -57,6 +57,6 @@
     "scope": "all",
     "pages": [],
     "autoInject": true,
-    "updatedAt": "2026-12-02T05:08:59.896Z"
+    "updatedAt": "2026-12-02T05:10:20.637Z"
   }
 ]
