@@ -523,5 +523,12 @@
     "code": 301,
     "at": "2026-11-24T04:52:23.132Z",
     "fromRaw": "/products/ovo-toilet"
+  },
+  {
+    "from": "/products/sikatile-405-lite-13-5kg",
+    "to": "/collections/adhesives",
+    "code": 301,
+    "at": "2026-12-09T05:42:39.872Z",
+    "fromRaw": "/products/sikatile-405-lite-13-5kg"
   }
 ]
