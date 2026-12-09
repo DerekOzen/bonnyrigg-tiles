@@ -523,12 +523,5 @@
     "code": 301,
     "at": "2026-11-24T04:52:23.132Z",
     "fromRaw": "/products/ovo-toilet"
-  },
-  {
-    "from": "/products/sikatile-405-lite-13-5kg",
-    "to": "/products/sikatile-400-evo-pro-20kg",
-    "code": 301,
-    "at": "2026-12-09T05:28:28.428Z",
-    "fromRaw": "/products/sikatile-405-lite-13-5kg"
   }
 ]
