@@ -1,0 +1,100 @@
+{
+  "pg-3372": {
+    "pageId": "pg-3372",
+    "path": "/",
+    "score": 72,
+    "summary": "The home page is strong on structure, answer-first openings and depth, but it shares its showroom keyword with /showroom, carries several unverified client claims and en dashes, and its schema needs checking against the visible FAQs and confirmed facts.",
+    "suggestedTitle": "Tiles Sydney | Family-Owned Tile Store in Bonnyrigg",
+    "suggestedMeta": "Family-owned Bonnyrigg tile store serving Sydney. Browse marble, stone and travertine look tiles, bathroomware, tapware and trade supplies. Visit us in store.",
+    "schemaRecommendation": "Keep Organization + LocalBusiness + WebSite as a single linked graph (shared @id, real sameAs profiles, geo, and openingHours only if the client confirms them). FAQPage must mirror the visible 'Questions we hear in the showroom' Q&As word for word, so verify that. Optionally add an ItemList for the featured BT Specials. BreadcrumbList is not needed on the home page.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The home title 'Tiles Sydney | Bonnyrigg Tiles Showroom, South West Sydney' is a near-twin of /showroom ('Tile Showroom Sydney | Bonnyrigg Tiles, South West Sydney'), sharing the showroom, Sydney and South West Sydney terms.",
+        "fix": "Give the home its own brand and head-term title (e.g. 'Tiles Sydney | Family-Owned Tile Store in Bonnyrigg') and leave 'tile showroom' and 'South West Sydney' to /showroom.",
+        "rule": "M7"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "Home H2s 'Your tile showroom in south west Sydney' and 'The Bonnyrigg tile showroom' target the same primary intent as the /showroom page, and the home meta repeats 'tile showroom'.",
+        "fix": "Shorten these home sections to a summary that links to /showroom with the exact anchor 'tile showroom in south west Sydney', and remove the showroom keyword from the home meta.",
+        "rule": "M12"
+      },
+      {
+        "category": "style",
+        "severity": "medium",
+        "issue": "The visible copy uses en dashes in '43–45 Bonnyrigg Avenue' and '7am–5pm'.",
+        "fix": "Replace them with hyphens or reword (e.g. '43-45 Bonnyrigg Avenue', '7am to 5pm'), and check the schema and alt text for the same characters.",
+        "rule": "M26"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page asserts 'Free colour consultation', 'Sydney metro delivery', 'Wholesale to the public' and 'Clearance floor tiles from $5 per m²' (repeated in the meta). These claims may be unverified.",
+        "fix": "Verify each claim against the client's Fact Register before publishing, and remove or soften any that are not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The street address, trading hours (Mon-Fri 7am-5pm, Sat 7am-3pm, closed Sunday) and 'Showroom open Monday to Saturday' are stated as fact, and the trust strip repeats them twice.",
+        "fix": "Confirm the hours and address with the client, and only then mirror them in LocalBusiness schema and on GBP.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page says '13 ranges imported by us' and '13 ranges in marble, travertine, stone and concrete looks', but only 8 BT Special H3s are shown, and the starting prices ($25 and $28 per m²) are also unconfirmed.",
+        "fix": "Reconcile the range count with what is actually listed or linked, and verify the per-m² prices with the client.",
+        "rule": "M21"
+      },
+      {
+        "category": "schema",
+        "severity": "medium",
+        "issue": "FAQPage schema is present, but nothing confirms it matches the visible FAQ text, and Organization and LocalBusiness may be duplicated, unlinked entities.",
+        "fix": "Regenerate FAQPage from the visible Q&As, merge Organization and LocalBusiness under one @id, and add sameAs, geo and confirmed openingHours only.",
+        "rule": "M24"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Some headings are generic: the H3 department labels ('Tiles', 'Bathroom Ware', 'Tapware', 'Kitchen') and the closing H2 'Bring your home to life'.",
+        "fix": "Rewrite them as descriptive, keyword-aware headings (e.g. 'Floor and wall tiles', 'Vanities, baths and toilets') and make the closing H2 specific to the offer.",
+        "rule": "M10"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The excerpt shows only CTA-style links ('Shop all products', 'View all BT Specials') and a single woven link, with no clear in-prose links to /guides, /gallery, /showroom or the FAQs.",
+        "fix": "Weave exact-match anchors (e.g. 'tile slip ratings', 'how many tiles you need') into the relevant paragraphs, styled as visible links, and keep them out of card or button anchors.",
+        "rule": "M9"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The page shows family-owned and importer claims but no visible real customer reviews, trade or supplier credentials, or business registration details.",
+        "fix": "Add real GBP reviews and verified brand or supplier credentials only, with no fabricated testimonials.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The trust ticker text is repeated twice in the markup, and the page runs to 3,711 words and 81 images, which risks duplicate text and layout shift.",
+        "fix": "Render the marquee text once or mark the duplicate aria-hidden, and confirm all images have width/height and that below-the-fold ones lazy-load.",
+        "rule": "M17"
+      },
+      {
+        "category": "meta",
+        "severity": "low",
+        "issue": "The meta is about 160 characters, so it may truncate, and it spends space on a price claim that is not yet verified.",
+        "fix": "Tighten it to about 150-158 characters, lead with the offer and brand, and drop the price unless confirmed.",
+        "rule": "M8"
+      }
+    ],
+    "auditedAt": "2026-12-10T07:43:47.546Z",
+    "auditedBy": "derek",
+    "model": "claude-sonnet-5-5"
+  }
+}
