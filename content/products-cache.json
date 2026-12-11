@@ -29364,8 +29364,8 @@
       "sku": "Grey White / 600 x 600: MN66716M Grey White / 600 x 1200: MN612716M Beige / 600 x 600: 66717M Beige / 600 x 1200: MN-61271M",
       "brand": "",
       "category": "",
-      "price": 26,
-      "salePrice": null,
+      "price": 28,
+      "salePrice": 25.2,
       "stock": "instock",
       "priceText": "from $26",
       "variants": [
@@ -49645,5 +49645,5 @@
     "pg-3577"
   ],
   "complete": true,
-  "builtAt": "2026-12-11T05:54:56.797Z"
+  "builtAt": "2026-12-11T05:55:49.723Z"
 }
