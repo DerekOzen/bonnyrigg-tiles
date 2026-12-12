@@ -530,5 +530,12 @@
     "code": 301,
     "at": "2026-12-09T05:42:39.872Z",
     "fromRaw": "/products/sikatile-405-lite-13-5kg"
+  },
+  {
+    "from": "/collections/clearance",
+    "to": "/collections/tiles",
+    "code": 301,
+    "at": "2026-12-12T15:01:06.112Z",
+    "fromRaw": "/collections/clearance"
   }
 ]

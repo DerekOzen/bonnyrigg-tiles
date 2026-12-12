@@ -1,4 +1,4 @@
-// Nifty — redirect handler (Cloudflare Pages Function). v3
+// Nifty — redirect handler (Cloudflare Pages Function). v4
 // Managed by the dashboard — 301 Redirect Bulk Delete & Replace. Do not edit by hand.
 //
 // Jobs (all run ONLY after normal serving, and only when a request would otherwise 404 — real pages,
@@ -12,8 +12,19 @@
 //     trailing slash) old path; we send the visitor STRAIGHT to the final target in ONE 301 — no
 //     /old -> /old/ -> /target chain, whatever capitalisation or trailing slash they used.
 //  3) Otherwise, if only the slash/case differs from a real page, send them to its canonical form.
+//
+// v4 adds job 0, which runs first:
+//  0) Never show a page the current build no longer has. After a page is unpublished, deleted or
+//     moved, Cloudflare Pages can keep answering for its old URL from a stored copy for up to a week
+//     (a new build does not clear it, and neither does "Purge everything"). A stored copy carries an
+//     Age header; pages served from the current build do not. When a page response carries Age, the
+//     handler asks the asset server again under a one-off query string — which a stored copy cannot
+//     match — and uses THAT answer: the current page if it still exists, otherwise the normal "not
+//     found" path below (so an old URL with a redirect rule is redirected, and one without is a 404).
+//     Only page-like GET/HEAD requests are checked; /admin, /uploads and file-like paths never are.
+//     If the second lookup fails for any reason, the original response is returned unchanged.
 
-const REDIRECTS = {"/products/classic-grand-shower/":"/collections/showers/","/products/classic-shower-on-bracket/":"/collections/showers/","/products/exclusive-combination-wall-mixer/":"/collections/combo-mixer/","/products/exclusive-wall-mixer/":"/collections/wall-mixer/","/products/luxury-basin-mixer/":"/collections/basin-mixer/","/products/luxury-grand-2-in-1-shower-top-inlet/":"/collections/showers/","/products/luxury-swivel-bath-spout/":"/collections/bath-spouts/","/products/luxury-wall-mixer/":"/collections/wall-mixer/","/products/malo-wall-mixer/":"/collections/wall-mixer/","/products/mosman-swivel-bath-spout/":"/collections/bath-spouts/","/products/niagara-bath-spout/":"/collections/bath-spouts/","/products/ocean-bath-spout/":"/collections/bath-spouts/","/products/parker-basin-mixer/":"/collections/basin-mixer/","/products/rio-black-curved-vanity/":"/collections/vanity/","/products/rio-white-curved-vanity/":"/collections/vanity/","/blogs/news/":"/guides/","/collections/building-supplies/":"/collections/trade-supplies/","/collections/frontpage/":"/shop/","/collections/shower-arms/":"/collections/showers/","/collections/shower-heads/":"/collections/showers/","/collections/shower-sets/":"/collections/showers/","/collections/showers-multi-function/":"/collections/showers/","/collections/tools/":"/collections/trade-supplies/","/collections/wet-saws/":"/collections/tiling-tools/","/collections/all/":"/shop/","/collections/":"/shop/","/tile/outdoor-tiles/":"/collections/outdoor-tiles/","/pages/about-us/":"/about/","/pages/contact/":"/showroom/","/pages/faqs/":"/faqs/","/pages/gallery/":"/gallery/","/pages/privacy-policy/":"/privacy-policy/","/pages/sales-terms-conditions/":"/sales-terms-conditions/","/pages/vehicle-loading-policy/":"/vehicle-loading-policy/","/products/classic-2-in-1-shower/":"/collections/showers/","/products/classic-basin-mixer/":"/collections/basin-mixer/","/products/classic-bath-spout/":"/collections/bath-spouts/","/products/classic-wall-mixer/":"/collections/wall-mixer/","/products/corner-fit-bath/":"/collections/bath-tub/","/products/egg-shape-bath/":"/collections/bath-tub/","/products/espada-bath/":"/collections/bath-tub/","/products/exclusive-basin-mixer/":"/collections/basin-mixer/","/products/freemantle-bath-1690x790x610mm-gloss-white-non-overflow/":"/collections/bath-tub/","/products/glamour-basin-mixer/":"/collections/basin-mixer/","/products/glamour-combination-mixer/":"/collections/combo-mixer/","/products/glamour-wall-mixer/":"/collections/wall-mixer/","/products/high-back-bath/":"/collections/bath-tub/","/products/jeni-sink-mixer/":"/collections/kitchen-mixer/","/products/lucia-bath/":"/collections/bath-tub/","/products/luxury-2-in-1-shower-top-inlet/":"/collections/showers/","/products/luxury-combination-mixer/":"/collections/combo-mixer/","/products/luxury-hand-shower-rail/":"/collections/showers/","/products/malo-basin-mixer/":"/collections/basin-mixer/","/products/mimi-hand-shower-rail/":"/collections/showers/","/products/mosman-basin-mixer/":"/collections/basin-mixer/","/products/mosman-combination-mixer-chrome/":"/collections/combo-mixer/","/products/mosman-hand-shower-rail/":"/collections/showers/","/products/mosman-wall-mixer/":"/collections/wall-mixer/","/products/nano-scratch-resistant-sink/":"/collections/kitchen-sinks/","/products/parker-combination-mixer/":"/collections/combo-mixer/","/products/parker-hand-shower-rail/":"/collections/showers/","/products/parker-swivel-bath-spout/":"/collections/bath-spouts/","/products/parker-wall-mixer/":"/collections/wall-mixer/","/products/pavilion-corner-fit-bath/":"/collections/bath-tub/","/products/piccolo-basin-mixer/":"/collections/basin-mixer/","/products/piccolo-wall-mixer/":"/collections/wall-mixer/","/products/ronda-bath-1350x1350x620mm-gloss-white-overflow/":"/collections/bath-tub/","/products/round-back-to-wall-bath/":"/collections/bath-tub/","/products/sikaceram�-690-elite/":"/products/sikaceram-690-elite/","/products/square-multi-fit-bath/":"/collections/bath-tub/","/products/waverly-fluted-ribbed-back-to-walk-bath/":"/collections/bath-tub/","/cart/":"/enquiry-cart/","/collections/kitchen-mixer/kitchen-mixer/":"/collections/kitchen-mixer/","/collections/tiles/tiles/":"/collections/tiles/","/products/ovo-toilet/":"/collections/toilet/","/products/sikatile-405-lite-13-5kg/":"/collections/adhesives/"};
+const REDIRECTS = {"/products/classic-grand-shower/":"/collections/showers/","/products/classic-shower-on-bracket/":"/collections/showers/","/products/exclusive-combination-wall-mixer/":"/collections/combo-mixer/","/products/exclusive-wall-mixer/":"/collections/wall-mixer/","/products/luxury-basin-mixer/":"/collections/basin-mixer/","/products/luxury-grand-2-in-1-shower-top-inlet/":"/collections/showers/","/products/luxury-swivel-bath-spout/":"/collections/bath-spouts/","/products/luxury-wall-mixer/":"/collections/wall-mixer/","/products/malo-wall-mixer/":"/collections/wall-mixer/","/products/mosman-swivel-bath-spout/":"/collections/bath-spouts/","/products/niagara-bath-spout/":"/collections/bath-spouts/","/products/ocean-bath-spout/":"/collections/bath-spouts/","/products/parker-basin-mixer/":"/collections/basin-mixer/","/products/rio-black-curved-vanity/":"/collections/vanity/","/products/rio-white-curved-vanity/":"/collections/vanity/","/blogs/news/":"/guides/","/collections/building-supplies/":"/collections/trade-supplies/","/collections/frontpage/":"/shop/","/collections/shower-arms/":"/collections/showers/","/collections/shower-heads/":"/collections/showers/","/collections/shower-sets/":"/collections/showers/","/collections/showers-multi-function/":"/collections/showers/","/collections/tools/":"/collections/trade-supplies/","/collections/wet-saws/":"/collections/tiling-tools/","/collections/all/":"/shop/","/collections/":"/shop/","/tile/outdoor-tiles/":"/collections/outdoor-tiles/","/pages/about-us/":"/about/","/pages/contact/":"/showroom/","/pages/faqs/":"/faqs/","/pages/gallery/":"/gallery/","/pages/privacy-policy/":"/privacy-policy/","/pages/sales-terms-conditions/":"/sales-terms-conditions/","/pages/vehicle-loading-policy/":"/vehicle-loading-policy/","/products/classic-2-in-1-shower/":"/collections/showers/","/products/classic-basin-mixer/":"/collections/basin-mixer/","/products/classic-bath-spout/":"/collections/bath-spouts/","/products/classic-wall-mixer/":"/collections/wall-mixer/","/products/corner-fit-bath/":"/collections/bath-tub/","/products/egg-shape-bath/":"/collections/bath-tub/","/products/espada-bath/":"/collections/bath-tub/","/products/exclusive-basin-mixer/":"/collections/basin-mixer/","/products/freemantle-bath-1690x790x610mm-gloss-white-non-overflow/":"/collections/bath-tub/","/products/glamour-basin-mixer/":"/collections/basin-mixer/","/products/glamour-combination-mixer/":"/collections/combo-mixer/","/products/glamour-wall-mixer/":"/collections/wall-mixer/","/products/high-back-bath/":"/collections/bath-tub/","/products/jeni-sink-mixer/":"/collections/kitchen-mixer/","/products/lucia-bath/":"/collections/bath-tub/","/products/luxury-2-in-1-shower-top-inlet/":"/collections/showers/","/products/luxury-combination-mixer/":"/collections/combo-mixer/","/products/luxury-hand-shower-rail/":"/collections/showers/","/products/malo-basin-mixer/":"/collections/basin-mixer/","/products/mimi-hand-shower-rail/":"/collections/showers/","/products/mosman-basin-mixer/":"/collections/basin-mixer/","/products/mosman-combination-mixer-chrome/":"/collections/combo-mixer/","/products/mosman-hand-shower-rail/":"/collections/showers/","/products/mosman-wall-mixer/":"/collections/wall-mixer/","/products/nano-scratch-resistant-sink/":"/collections/kitchen-sinks/","/products/parker-combination-mixer/":"/collections/combo-mixer/","/products/parker-hand-shower-rail/":"/collections/showers/","/products/parker-swivel-bath-spout/":"/collections/bath-spouts/","/products/parker-wall-mixer/":"/collections/wall-mixer/","/products/pavilion-corner-fit-bath/":"/collections/bath-tub/","/products/piccolo-basin-mixer/":"/collections/basin-mixer/","/products/piccolo-wall-mixer/":"/collections/wall-mixer/","/products/ronda-bath-1350x1350x620mm-gloss-white-overflow/":"/collections/bath-tub/","/products/round-back-to-wall-bath/":"/collections/bath-tub/","/products/sikaceram�-690-elite/":"/products/sikaceram-690-elite/","/products/square-multi-fit-bath/":"/collections/bath-tub/","/products/waverly-fluted-ribbed-back-to-walk-bath/":"/collections/bath-tub/","/cart/":"/enquiry-cart/","/collections/kitchen-mixer/kitchen-mixer/":"/collections/kitchen-mixer/","/collections/tiles/tiles/":"/collections/tiles/","/products/ovo-toilet/":"/collections/toilet/","/products/sikatile-405-lite-13-5kg/":"/collections/adhesives/","/collections/clearance/":"/collections/tiles/"};
 
 export async function onRequest(context) {
   const { request, next } = context;
@@ -34,7 +45,34 @@ export async function onRequest(context) {
     return Response.redirect(url.toString(), 301);
   }
 
-  const res = await next();
+  let res = await next();
+
+  // 0) Is this a stored copy of a page the current build no longer has? (see the notes above)
+  if (res.status === 200 && res.headers.has("age") && (request.method === "GET" || request.method === "HEAD")) {
+    try {
+      const p0 = url.pathname;
+      const seg0 = p0.split("/").pop() || "";
+      const lower0 = p0.toLowerCase();
+      const pageLike = !/\.[a-z0-9]{1,8}$/i.test(seg0)
+        && lower0 !== "/admin" && lower0.indexOf("/admin/") !== 0
+        && lower0.indexOf("/uploads/") !== 0 && lower0.indexOf("/__") !== 0;
+      const ct0 = (res.headers.get("content-type") || "").toLowerCase();
+      const assets = context.env && context.env.ASSETS;
+      if (pageLike && ct0.indexOf("text/html") === 0 && assets && typeof assets.fetch === "function" && !url.searchParams.has("__nf")) {
+        const probe = new URL(url.toString());
+        probe.searchParams.set("__nf", String(Date.now()));
+        // A clean request: no If-None-Match / If-Modified-Since, so the answer is never a bare 304.
+        const h = new Headers();
+        const ae = request.headers.get("accept-encoding"); if (ae) h.set("accept-encoding", ae);
+        const ac = request.headers.get("accept"); if (ac) h.set("accept", ac);
+        const fresh = await assets.fetch(new Request(probe.toString(), { method: request.method, headers: h }));
+        const fct = (fresh.headers.get("content-type") || "").toLowerCase();
+        if (fresh.status === 404) res = fresh;                                           // gone from the build
+        else if (fresh.status === 200 && fct.indexOf("text/html") === 0) res = fresh;    // still there: serve the current copy
+        // anything else (a redirect to the slash form, an error…): leave the original response alone
+      }
+    } catch (e) { /* keep the original response */ }
+  }
   if (res.status !== 404) return res;
 
   const path = url.pathname;
