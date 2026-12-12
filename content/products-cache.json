@@ -29365,7 +29365,7 @@
       "brand": "",
       "category": "",
       "price": 28,
-      "salePrice": 25.2,
+      "salePrice": null,
       "stock": "instock",
       "priceText": "from $26",
       "variants": [
@@ -49645,5 +49645,5 @@
     "pg-3577"
   ],
   "complete": true,
-  "builtAt": "2026-12-11T05:55:49.723Z"
+  "builtAt": "2026-12-12T14:45:31.103Z"
 }
