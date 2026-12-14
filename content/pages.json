@@ -131,13 +131,14 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-5",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-11-20T11:35:56.668Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-25T06:29:45.626Z",
-    "updatedBy": "sebastian",
+    "updatedAt": "2026-12-14T05:15:47.292Z",
+    "updatedBy": "gabriel",
     "featuredImage": "/uploads/wet-pendulum-slip-test-on-a-floor-tile.webp",
-    "featuredImageAlt": "Wet pendulum slip test being carried out on a floor tile"
+    "featuredImageAlt": "Wet pendulum slip test being carried out on a floor tile",
+    "isHome": false
   },
   {
     "id": "pg-50",
