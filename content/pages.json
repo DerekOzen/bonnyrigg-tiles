@@ -57339,10 +57339,12 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-5",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T04:05:30.237Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T04:05:30.237Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T04:46:25.478Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/types-of-tiles-explained-which-material--f38f283f.jpg",
+    "featuredImageAlt": "Different types of tiles including porcelain, ceramic and natural stone tiles. "
   }
 ]
