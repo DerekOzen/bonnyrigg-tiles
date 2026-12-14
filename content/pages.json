@@ -57303,11 +57303,13 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-5",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T04:05:30.237Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T04:05:30.237Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T04:35:47.312Z",
+    "updatedBy": "gabriel",
+    "featuredImageAlt": "Bathroom tiling with neatly installed wall and floor tiles during renovation. ",
+    "featuredImage": "/uploads/how-to-tile-a-bathroom-the-steps-materia-1455d186.jpg"
   },
   {
     "id": "pg-3383",
