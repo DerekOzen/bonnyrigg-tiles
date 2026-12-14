@@ -57251,11 +57251,13 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-5",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T04:05:30.237Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T04:05:30.237Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T04:12:28.373Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/bathroom-colour-schemes-how-to-pair-tile-0f222dcf.jpg",
+    "featuredImageAlt": "Bathroom colour schemes featuring beige tiles, timber vanity and brushed brass fixtures. "
   },
   {
     "id": "pg-3359",
