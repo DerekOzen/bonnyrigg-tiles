@@ -57285,11 +57285,13 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-5",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T04:05:30.237Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T04:05:30.237Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-14T04:33:56.009Z",
+    "updatedBy": "gabriel",
+    "featuredImageAlt": "How to clean bathroom tiles and grout using a microfibre cloth. ",
+    "featuredImage": "/uploads/how-to-clean-bathroom-tiles-and-grout-wi-f88a0b7f.jpg"
   },
   {
     "id": "pg-3364",
