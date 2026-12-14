@@ -57358,10 +57358,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-5",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-14T05:16:19.681Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-14T05:16:19.681Z",
+    "updatedAt": "2026-12-14T05:19:42.077Z",
     "updatedBy": "gabriel"
   }
 ]
