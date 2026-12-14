@@ -57347,5 +57347,21 @@
     "updatedBy": "gabriel",
     "featuredImage": "/uploads/types-of-tiles-explained-which-material--f38f283f.jpg",
     "featuredImageAlt": "Different types of tiles including porcelain, ceramic and natural stone tiles. "
+  },
+  {
+    "id": "pg-3385",
+    "path": "/guides",
+    "type": "post",
+    "title": "Tile Guides | Slip Ratings, Sizes, Finishes and More",
+    "seoTitle": "Tile Guides | Slip Ratings, Sizes, Finishes and More",
+    "seoDescription": "Plain-English tile guides from Bonnyrigg Tiles: tile types, slip ratings, finishes, sizes, small bathroom ideas, colour schemes, tiling, grout and cleaning.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-5",
+    "status": "draft",
+    "createdAt": "2026-12-14T05:16:19.681Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-14T05:16:19.681Z",
+    "updatedBy": "gabriel"
   }
 ]
