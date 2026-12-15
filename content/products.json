@@ -14,5 +14,13 @@
     "brand": "",
     "category": "",
     "stock": "instock"
+  },
+  "pg-3378": {
+    "price": 31,
+    "salePrice": null,
+    "sku": "600 x 600: TAJ-6600SL 600 x 1200: TAJ-61200SL",
+    "brand": "",
+    "category": "Products",
+    "stock": "instock"
   }
 }
