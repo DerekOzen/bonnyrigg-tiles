@@ -57363,5 +57363,21 @@
     "createdBy": "gabriel",
     "updatedAt": "2026-12-14T05:19:42.077Z",
     "updatedBy": "gabriel"
+  },
+  {
+    "id": "pg-3386",
+    "path": "/collections-clearance",
+    "type": "page",
+    "title": "Clearance Tiles Sydney | Once-Off Prices, Limited Batches",
+    "seoTitle": "Clearance Tiles Sydney | Once-Off Prices, Limited Batches",
+    "seoDescription": "Clearance tiles at once-off prices in our Bonnyrigg showroom. End of line and small batch stock, sold while it lasts. Ask what is left before it goes.",
+    "layout": "mockup",
+    "headerPartId": "header-4",
+    "footerPartId": "footer-5",
+    "status": "draft",
+    "createdAt": "2026-12-16T01:31:11.437Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-16T01:31:11.437Z",
+    "updatedBy": "derek"
   }
 ]
