@@ -57374,10 +57374,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-5",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-16T01:31:11.437Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-16T01:31:11.437Z",
+    "updatedAt": "2026-12-16T01:31:38.968Z",
     "updatedBy": "derek"
   }
 ]
