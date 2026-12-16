@@ -55255,10 +55255,10 @@
     "layout": "mockup",
     "headerPartId": "header-4",
     "footerPartId": "footer-5",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-11-23T06:16:02.639Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-12T14:44:36.887Z",
+    "updatedAt": "2026-12-16T00:29:37.109Z",
     "updatedBy": "joshua",
     "category": "Product Categories"
   },
